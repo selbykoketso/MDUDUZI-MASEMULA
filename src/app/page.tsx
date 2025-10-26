@@ -9,14 +9,14 @@ import {
 } from '@heroicons/react/24/solid';
 import ClientMarquee from '../components/ClientMarquee'; // ensure this file exists at src/components/ClientMarquee.tsx
 import { SiAdobephotoshop, SiAdobeillustrator, SiCinema4D, SiAdobepremierepro, SiAdobeaftereffects } from 'react-icons/si';
-import { FaUser, FaHome } from 'react-icons/fa'; // Font Awesome
-import { HiOutlineUser } from 'react-icons/hi';   // Heroicons
+// import { FaUser, FaHome } from 'react-icons/fa'; // Font Awesome
+// import { HiOutlineUser } from 'react-icons/hi';   // Heroicons
 import { FaCamera, FaBook, FaBicycle, FaGamepad, FaChessKnight, FaFilm } from 'react-icons/fa';
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-
+import Image from "next/image"
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
