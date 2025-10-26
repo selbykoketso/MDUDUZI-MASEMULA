@@ -285,7 +285,7 @@ export default function Home() {
               </div>
 
               <div>
-                <img
+                <Image
                   src="/images/jacobs-van.jpg"
                   alt="Jacobs Coffee Van"
                   className="w-full rounded shadow object-cover h-56"
