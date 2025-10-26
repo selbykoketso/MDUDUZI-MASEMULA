@@ -6,6 +6,7 @@ import {
   MarqueeFade,
   MarqueeItem,
 } from '@/components/ui/shadcn-io/marquee';
+import Image from "next/image"
 
 const ClientMarquee = () => {
   const clients = [
@@ -33,7 +34,7 @@ const ClientMarquee = () => {
             className="h-52 w-52 flex items-start justify-center"
           >
             <div className="flex flex-col items-center text-center">
-              <img
+              <Image
                 alt={client.name}
                 src={client.logoUrl}
                 className="h-35 w-35 object-contain rounded-full"
