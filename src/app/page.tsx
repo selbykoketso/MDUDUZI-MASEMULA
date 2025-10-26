@@ -116,7 +116,7 @@ export default function Home() {
         {/* Hero */}
         <section id="home" className="bg-blue-500 text-white py-12 md:py-20">
           <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
-            <img
+            <Image
               src="/images/profile-photo.jpg"
               alt="Mduduzi Masemula"
               className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover flex-shrink-0"
