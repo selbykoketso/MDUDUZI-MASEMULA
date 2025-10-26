@@ -233,7 +233,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-4 rounded shadow">
-                <h3 className="font-semibold">2021-2023: Baizel's Shoe Care - Partner</h3>
+                <h3 className="font-semibold">2021-2023: Baizel$apos;s Shoe Care - Partner</h3>
                 <p className="text-sm">Kwandebeli, MP</p>
                 <p className="text-sm">Phone: +27 79 179 8743</p>
               </div>
