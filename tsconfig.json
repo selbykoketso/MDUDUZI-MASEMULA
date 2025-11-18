@@ -1,5 +1,9 @@
 {
   "compilerOptions": {
+    "baseUrl": ".", // Sets the base directory for non-relative imports
+    "paths": {
+        "@/*": ["./*"] // Optional: Map @/ to the src directory if using src
+    },
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,

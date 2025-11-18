@@ -219,6 +219,69 @@ export default function Portfolio() {
                 <div className="w-full h-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-8xl font-bold">
                   M
                 </div>
+        {/* Mobile dropdown */}
+        {menuOpen && (
+          <div className="md:hidden bg-blue-600/95 border-t border-blue-700">
+            <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col">
+              {navLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMenuOpen(false)}
+                  className="py-2 px-2 rounded hover:bg-blue-700/40"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+      </header>
+
+      {/* Add padding-top so anchored sections don't hide under the sticky header */}
+      <main className="pt-0">
+        {/* Hero */}
+        <section id="home" className="bg-blue-500 text-white py-12 md:py-20">
+          <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+            <Image
+              src="/images/profile-photo.jpg"
+              alt="Mduduzi Masemula"
+              className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover flex-shrink-0"
+            />
+            <div>
+              <h1 className="text-3xl md:text-4xl font-bold">Mduduzi Masemula</h1>
+              <p className="text-lg md:text-xl mt-2">Self-Taught Graphic Designer</p>
+              <p className="mt-1">Pretoria / Johannesburg</p>
+            </div>
+          </div>
+        </section>
+
+        {/* About */}
+        <section id="about" className="py-12 pt-20 md:py-16 text-gray-800">
+          <div className="max-w-7xl mx-auto px-4">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center">About Me</h2>
+            <span className="text-sm font-pacifico md:text-xl">A passionate, Self-Taught, and detail-oriented Graphic/Digital Designer from Johannesburg, South Africa. I
+              specialize in 2D and 3D designs, brand identity, and digital media. With over 8 years of hands-on experience,
+              I help businesses communicate visually and build memorable brands.
+              My work is inspired by movement, emotion, and purpose because great design moves people
+            </span>
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* <div>
+                <h3 className="text-xl font-semibold mb-2">Profile</h3>
+                <ul className="list-disc pl-5 space-y-1 text-sm md:text-base">
+                  <li>Date of Birth: 30 March 2001</li>
+                  <li>Gender: Male</li>
+                  <li>Nationality: African</li>
+                  <li>Marital Status: Single</li>
+                  <li>Religion: Christianity</li>
+                  <li>Health Status: Good</li>
+                  <li>Criminal Record: None</li>
+                  <li>License: Code 10</li>
+                </ul>
+              </div> */}
+
+              <div>
+
               </div>
             </div>
           </div>
@@ -412,6 +475,8 @@ export default function Portfolio() {
           <p>&copy; {new Date().getFullYear()} Mduduzi Masemula. All rights reserved.</p>
         </div>
       </footer>
+        </section>
+
     </div>
   );
 }

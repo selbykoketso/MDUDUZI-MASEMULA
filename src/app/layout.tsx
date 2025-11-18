@@ -25,7 +25,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "MDUDUZI MASEMULA",
-  description: "My personal portfolio",
+  description: "Welcom to my portfolio",
 };
 
 export default function RootLayout({
